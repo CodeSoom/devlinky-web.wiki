@@ -20,5 +20,7 @@ From https://github.com/CodeSoom/project-react-1-daadaadaah
 $ git rebase upstream/master
 Successfully rebased and updated refs/heads/master.
 
+$ git push
+
 ```
 
