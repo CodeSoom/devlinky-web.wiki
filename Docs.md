@@ -6,6 +6,8 @@ $ git push --set-upstream origin <branch_name>
 
 ### upstream 원격 저장소와 origin 원격 저장소간의 Sync 맞추기
 ```
+$ git remote add upstream <url>
+
 $ git checkout master
 Switched to branch 'master'
 Your branch is up to date with 'origin/master'.
