@@ -1,4 +1,8 @@
 # Github
+## Wiki 작성팁
+https://gist.github.com/ihoneymon/652be052a0727ad59601
+
+
 ### Push
 ```
 $ git push --set-upstream origin <branch_name>
