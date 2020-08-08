@@ -1,5 +1,5 @@
 # Github
-## Wiki 작성팁
+### Wiki 작성팁
 https://gist.github.com/ihoneymon/652be052a0727ad59601
 
 
