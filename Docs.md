@@ -32,15 +32,25 @@ $ git push
 
 ```
 
-### upstream 원격 저장소의 PR 가져오기
+### Local에서 PR 리뷰 후 push 하기  
 ```
-$ git pull upstream pull/<PR_NUMBER>/head:pr-<PR_NUMBER> 
-From https://github.com/codesoom/project-react-1-daadaadaah
- * [new ref]         refs/pull/20/head -> pr-20
-Merge made by the 'recursive' strategy.
- README.md              | 29 ++++++++++++++++++++---------
- test/home_page_test.js |  2 --
- 2 files changed, 20 insertions(+), 11 deletions(-)
+1. PR 보낸 사람의 repo clone 하기
+$ git clone <PR 보낸 사람의 repository url>
+$ cd <repository name>
 
-# ex) $ git pull upstream pull/20/head:pr-20
+2. 보낸 PR의 branch로 이동
+$ git checkout <보낸 PR의 branch name>
+
+3. 코드 수정
+- ~~~~
+
+4. commit & push
+$ git add .
+$ git commit
+$ git push
+
+4. PR에가서 push 확인하기!
+
+
+
 ```
