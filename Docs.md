@@ -32,13 +32,15 @@ $ git push
 
 ```
 
-## PR 가져오기
+### PR 가져오기
 ```
-$ git pull upstream pull/<PR_NUMBER>/head:pr-<PR_NUMBER> # ex) $ git pull upstream pull/20/head:pr-20
+$ git pull upstream pull/<PR_NUMBER>/head:pr-<PR_NUMBER> 
 From https://github.com/codesoom/project-react-1-daadaadaah
  * [new ref]         refs/pull/20/head -> pr-20
 Merge made by the 'recursive' strategy.
  README.md              | 29 ++++++++++++++++++++---------
  test/home_page_test.js |  2 --
  2 files changed, 20 insertions(+), 11 deletions(-)
+
+# ex) $ git pull upstream pull/20/head:pr-20
 ```
