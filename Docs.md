@@ -32,7 +32,7 @@ $ git push
 
 ```
 
-### PR 가져오기
+### upstream 원격 저장소의 PR 가져오기
 ```
 $ git pull upstream pull/<PR_NUMBER>/head:pr-<PR_NUMBER> 
 From https://github.com/codesoom/project-react-1-daadaadaah
