@@ -8,7 +8,7 @@ https://gist.github.com/ihoneymon/652be052a0727ad59601
 $ git push --set-upstream origin <branch_name>
 ```
 
-### upstream 원격 저장소와 origin 원격 저장소간의 Sync 맞추기
+### upstream 원격 저장소의 master와 origin 원격 저장소의 master간의 Sync 맞추기
 ```
 $ git remote add upstream <url>
 
@@ -31,6 +31,20 @@ Successfully rebased and updated refs/heads/master.
 $ git push
 
 ```
+
+
+### origin 원격 저장소의 master와 origin 원격 저장소의 branch간의 Sync 맞추기
+
+```
+$ git checkout <branch_name(ex : dev/#44)>
+Switched to branch 'dev/#44'
+
+$ git rebase origin/master
+Successfully rebased and updated refs/heads/dev/#44.
+
+```
+
+
 
 ### Local에서 PR 리뷰 후 push 하기  
 ```
