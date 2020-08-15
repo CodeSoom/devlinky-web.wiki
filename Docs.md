@@ -1,7 +1,8 @@
 # Github
+- [git-cheat-sheet](https://tech.10000lab.xyz/git/git-cheat-sheet.html)
+
 ### Wiki 작성팁
 https://gist.github.com/ihoneymon/652be052a0727ad59601
-
 
 ### Push
 ```
