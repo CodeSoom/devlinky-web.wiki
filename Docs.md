@@ -69,3 +69,13 @@ $ git push
 
 
 ```
+
+### .gitignore가 제대로 작동되지 않아서 ignore처리된 파일이 changes에 나올때
+: [git의 cache가 문제가 때문에 발생하는 것이므로, 아래 명령어를 통해 cache 내용을 전부 삭제한 후 다시 add All 해서 커밋하면 됨](https://jojoldu.tistory.com/307)
+```
+git rm -r --cached .
+git add .
+git commit -m "fixed untracked files"
+```
+
+
